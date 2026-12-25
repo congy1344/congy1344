@@ -1,21 +1,11 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120%2C50:1e293b%2C100:1d4ed8&height=175&section=header&text=Huynh%20Cong%20Y&fontSize=42&fontColor=f8fafc&fontAlignY=38&desc=Backend%2C%20Full-Stack%20%26%20Quality%20Engineering&descSize=16&descAlignY=61&descColor=cbd5e1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a%2C55:1e3a8a%2C100:2563eb&height=175&section=header&text=Huynh%20Cong%20Y&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Backend%2C%20Full-Stack%20%26%20Quality%20Engineering&descSize=16&descAlignY=61&descColor=e2e8f0" />
-    <img width="100%" alt="Huynh Cong Y" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:1e293b,100:1d4ed8&height=175&section=header&text=Huynh%20Cong%20Y&fontSize=42&fontColor=f8fafc&fontAlignY=38&desc=Backend,%20Full-Stack%20%26%20Quality%20Engineering&descSize=16&descAlignY=61&descColor=cbd5e1" />
-  </picture>
+  <img width="100%" alt="Huynh Cong Y" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1d4ed8&height=175&section=header&text=Huynh%20Cong%20Y&fontSize=42&fontColor=f8fafc&fontAlignY=38&desc=Backend%20%7C%20Full-Stack%20%7C%20Quality%20Engineering&descSize=16&descAlignY=61&descColor=cbd5e1" />
 </p>
 
 <p align="center">
-  <a href="https://huynhcongy-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/huynh-cong-y">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:huynhcongy2004@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1e293b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://huynhcongy-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/huynh-cong-y"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:huynhcongy2004@gmail.com"><img src="https://img.shields.io/badge/Email-1e293b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
